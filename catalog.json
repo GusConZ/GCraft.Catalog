@@ -17,6 +17,14 @@
             "size": 2453994,
             "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
           }
+        ],
+        "resourcePacks": [
+          {
+            "file": "arkeology-prueba.zip",
+            "url": "https://raw.githubusercontent.com/GusConZ/GCraft.Catalog/main/modpacks/arkeology/resourcepacks/arkeology-prueba.zip",
+            "size": 205,
+            "sha256": "49c12134bb36298fc1964797569e460bf596f4e5fd9c13945d8d4d5db0dd0704"
+          }
         ]
       }
     },
