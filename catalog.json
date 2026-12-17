@@ -1,6 +1,25 @@
 {
-  "schema": 1,
+  "schema": 2,
   "servers": [
+    {
+      "id": "arkeology",
+      "name": "Arkeology",
+      "host": "Arkeology.aternos.me",
+      "port": 34929,
+      "minecraftVersion": "1.21.1",
+      "pack": {
+        "loader": "fabric",
+        "version": "0.20.1",
+        "mods": [
+          {
+            "file": "fabric-api-0.116.19+1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+            "size": 2453994,
+            "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
+          }
+        ]
+      }
+    },
     {
       "id": "norte",
       "name": "Exploración Norte",
