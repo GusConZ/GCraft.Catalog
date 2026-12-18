@@ -12,20 +12,91 @@
         "version": "0.20.1",
         "mods": [
           {
+            "file": "diorama-0.14.0+1.21-1.21.1.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-e00732f6e91035d7e4bba9937fe3e02bdefaf902444619d7e6e7a2cb3f4b3c1e.jar",
+            "size": 2058965,
+            "sha256": "e00732f6e91035d7e4bba9937fe3e02bdefaf902444619d7e6e7a2cb3f4b3c1e"
+          },
+          {
             "file": "fabric-api-0.116.19+1.21.1.jar",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d.jar",
             "size": 2453994,
             "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
+          },
+          {
+            "file": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff.jar",
+            "size": 2791343,
+            "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff"
+          },
+          {
+            "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d.jar",
+            "size": 1574609,
+            "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d"
           }
         ],
         "resourcePacks": [
           {
-            "file": "arkeology-prueba.zip",
-            "url": "https://raw.githubusercontent.com/GusConZ/GCraft.Catalog/main/modpacks/arkeology/resourcepacks/arkeology-prueba.zip",
-            "size": 205,
-            "sha256": "49c12134bb36298fc1964797569e460bf596f4e5fd9c13945d8d4d5db0dd0704"
+            "file": "Default-Dark-Mode-26.4-2026.12.0.zip",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/resourcepacks-b6512eacc8b3196d77a4ca4d27e8ce4479bdd12b5797f50582346b8565fe0971.zip",
+            "size": 767790,
+            "sha256": "b6512eacc8b3196d77a4ca4d27e8ce4479bdd12b5797f50582346b8565fe0971"
           }
-        ]
+        ],
+        "configs": [
+          {
+            "file": "fabric/indigo-renderer.properties",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-a9952f65334027c0a32a271875dfe631ae4b245a0a6ee66f2cdafcb7d70391a5.properties",
+            "size": 290,
+            "sha256": "a9952f65334027c0a32a271875dfe631ae4b245a0a6ee66f2cdafcb7d70391a5"
+          },
+          {
+            "file": "iris-excluded.json",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb.json",
+            "size": 31,
+            "sha256": "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+          },
+          {
+            "file": "iris.properties",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-3a0427fd2a9e54efa5507bd75aa56f9163d5bbf38ad0bea0adc0a9a223366870.properties",
+            "size": 281,
+            "sha256": "3a0427fd2a9e54efa5507bd75aa56f9163d5bbf38ad0bea0adc0a9a223366870"
+          },
+          {
+            "file": "sodium-fingerprint.json",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-92986099caf7c8f2dbc2305f79e450a412a2bbd4df78f38da27386bbec465f10.json",
+            "size": 427,
+            "sha256": "92986099caf7c8f2dbc2305f79e450a412a2bbd4df78f38da27386bbec465f10"
+          },
+          {
+            "file": "sodium-mixins.properties",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01.properties",
+            "size": 258,
+            "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+          },
+          {
+            "file": "sodium-options.json",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/configs-44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f.json",
+            "size": 762,
+            "sha256": "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+          }
+        ],
+        "shaderPacks": [
+          {
+            "file": "Mellow v3.5.1.zip",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/shaderpacks-6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81.zip",
+            "size": 1973313,
+            "sha256": "6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81"
+          }
+        ],
+        "options": {
+          "file": "options.txt",
+          "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/root-c86dbc65b73312ede05b1fd1dbd96ed8dd0e0e804bff384c8178b90f833e1672.txt",
+          "size": 3530,
+          "sha256": "c86dbc65b73312ede05b1fd1dbd96ed8dd0e0e804bff384c8178b90f833e1672"
+        },
+        "useReleaseAssets": true
       }
     },
     {
