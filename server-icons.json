@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "icons": {
+    "arkeology": {
+      "url": "https://raw.githubusercontent.com/GusConZ/GCraft.Catalog/main/servers/arkeology/icon.jpg",
+      "size": 90269,
+      "sha256": "9bb5722730d341fa213399dff0a0dd5227e25a261fd58202ae645e773d695e34"
+    }
+  }
+}
