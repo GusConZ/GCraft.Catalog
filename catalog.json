@@ -77,12 +77,6 @@
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-c0fa921deb8b421bbe4dfed030e52293/bundles-cd6645e0ae94ff9e6bbfd4aedd5d66c19c509ba4c757fe553bf9f8531dded0c4.zip",
             "size": 2047,
             "sha256": "cd6645e0ae94ff9e6bbfd4aedd5d66c19c509ba4c757fe553bf9f8531dded0c4"
-          },
-          {
-            "file": "bundle-c2b56dc8eb75badc1c3b3aa90b20cc13f60c65ac62b52513b276a7483adaaf02-1.zip",
-            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-047f5d5d884840a0874557a169f09fe1/bundles-72f39c7086f2a9702978f114a0768454f184e7fe59465df6db5ec17ec940b57f.zip",
-            "size": 507209,
-            "sha256": "72f39c7086f2a9702978f114a0768454f184e7fe59465df6db5ec17ec940b57f"
           }
         ],
         "useReleaseAssets": true
