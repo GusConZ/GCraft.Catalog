@@ -12,39 +12,57 @@
         "version": "0.20.1",
         "mods": [
           {
-            "file": "diorama-0.14.0+1.21-1.21.1.jar",
+            "file": "diorama-0.14.0\u002B1.21-1.21.1.jar",
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-e00732f6e91035d7e4bba9937fe3e02bdefaf902444619d7e6e7a2cb3f4b3c1e.jar",
             "size": 2058965,
             "sha256": "e00732f6e91035d7e4bba9937fe3e02bdefaf902444619d7e6e7a2cb3f4b3c1e"
           },
           {
-            "file": "fabric-api-0.116.19+1.21.1.jar",
+            "file": "fabric-api-0.116.19\u002B1.21.1.jar",
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d.jar",
             "size": 2453994,
             "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
           },
           {
-            "file": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+            "file": "iris-fabric-1.8.14-beta.1\u002Bmc1.21.1.jar",
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff.jar",
             "size": 2791343,
             "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff"
           },
           {
-            "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+            "file": "modmenu-11.0.5.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-fb3392f343a5494895062a3b3a6d623c/mods-afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5.jar",
+            "size": 975846,
+            "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5"
+          },
+          {
+            "file": "placeholder-api-2.4.2\u002B1.21.jar",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-fb3392f343a5494895062a3b3a6d623c/mods-c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443.jar",
+            "size": 232325,
+            "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+          },
+          {
+            "file": "sodium-fabric-0.8.13\u002Bmc1.21.1.jar",
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/mods-3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d.jar",
             "size": 1574609,
             "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d"
           }
         ],
+        "configs": [],
         "resourcePacks": [
           {
             "file": "Default-Dark-Mode-26.4-2026.12.0.zip",
             "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-32da94ce792a4faa89a75000cdcd81cd/resourcepacks-b6512eacc8b3196d77a4ca4d27e8ce4479bdd12b5797f50582346b8565fe0971.zip",
             "size": 767790,
             "sha256": "b6512eacc8b3196d77a4ca4d27e8ce4479bdd12b5797f50582346b8565fe0971"
+          },
+          {
+            "file": "MandalasGUI\u002BDakmode_1.21.6_v2.1.zip",
+            "url": "https://github.com/GusConZ/GCraft.Catalog/releases/download/arkeology-fb3392f343a5494895062a3b3a6d623c/resourcepacks-a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb.zip",
+            "size": 726042,
+            "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb"
           }
         ],
-        "configs": [],
         "shaderPacks": [
           {
             "file": "Mellow v3.5.1.zip",
@@ -53,7 +71,6 @@
             "sha256": "6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81"
           }
         ],
-        "useReleaseAssets": true,
         "bundles": [
           {
             "file": "bundle-8a5edab282632443219e051e4ade2d1d5bbc671c781051bf1437897cbdfea0f1-1.zip",
@@ -67,19 +84,20 @@
             "size": 2047,
             "sha256": "cd6645e0ae94ff9e6bbfd4aedd5d66c19c509ba4c757fe553bf9f8531dded0c4"
           }
-        ]
+        ],
+        "useReleaseAssets": true
       }
     },
     {
       "id": "norte",
-      "name": "Exploración Norte",
+      "name": "Exploraci\u00F3n Norte",
       "host": "norte.example.org",
       "port": 25565,
       "minecraftVersion": "1.21.1"
     },
     {
       "id": "sur",
-      "name": "Construcción Sur",
+      "name": "Construcci\u00F3n Sur",
       "host": "sur.example.org",
       "port": 25566,
       "minecraftVersion": "1.21.1"
